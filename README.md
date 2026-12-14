@@ -1,5 +1,7 @@
 # Verificador de portas TCP
 
+[![CI](https://github.com/Weverton-Correia/verificador-portas/actions/workflows/ci.yml/badge.svg)](https://github.com/Weverton-Correia/verificador-portas/actions/workflows/ci.yml)
+
 Script em Python que descobre quais portas TCP de uma máquina estão abertas e compara com a **linha de base**: a lista de portas que deveriam estar abertas. Porta aberta fora da linha de base vira alerta.
 
 Feito para praticar resposta a incidentes: numa máquina suspeita, um serviço novo escutando numa porta pode ser um backdoor, um acesso remoto instalado por alguém ou um serviço esquecido. Usa só a biblioteca padrão do Python.
